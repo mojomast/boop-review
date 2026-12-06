@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-print-mode="darkroom" data-reader-mode="scroll">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <title>THE BOOP REVIEW · Vol. 3 No. 4 — The agent platform where the pet is the principal</title>
+  <meta name="description" content="THE BOOP REVIEW examines BOOP, the Behavioral Orchestration &amp; Operations Platform: how pets run and control their own AI agents, from paw-tap input to audited, nose-consented action." />
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./site.css" />
+  <link rel="stylesheet" href="./page-reader.css" />
+</head>
+<body>
+  <a class="skip-link" href="#toc-spread">Skip to contents</a>
+  <svg class="svg-defs-vault" aria-hidden="true">
+    <defs>
+      <pattern id="halftone-dots" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="currentColor" opacity="0.2"/><circle cx="6" cy="6" r="1.1" fill="currentColor" opacity="0.2"/></pattern>
+      <pattern id="blueprint-grid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.16"/></pattern>
+    </defs>
+  </svg>
+
+  <header class="press-running-header" aria-label="Running header and reader controls">
+    <div class="scroll-ink-progress" aria-hidden="true"></div>
+    <div class="running-header-inner">
+      <div class="header-left-folio">
+        <a href="#issue-cover" class="cmyk-target-mark" title="Return to the cover"><span class="si-monogram" aria-label="THE BOOP REVIEW">Bp<span>.</span></span></a>
+        <div class="running-pub-meta"><strong id="running-section-label" class="running-section-label">FOLIO 01 / COVER</strong></div>
+      </div>
+      <nav class="running-spread-strip" aria-label="Issue folios">
+        <div id="folio-page-tabs" class="folio-page-tabs"></div>
+      </nav>
+      <div class="header-right-press">
+        <button id="btn-page-mode" type="button" class="press-tool-btn" aria-pressed="false" aria-controls="page-reader-controls" title="Enter full-screen page view"><span aria-hidden="true">▣</span><span id="page-mode-label">Pages</span></button>
+        <button id="btn-find" type="button" class="press-tool-btn" aria-haspopup="dialog" aria-controls="finder">Find <kbd>/</kbd></button>
+        <details class="reader-options">
+          <summary>Options</summary>
+          <div class="reader-options-panel">
+            <div class="stock-switcher" role="group" aria-label="Paper stock and ink mode">
+              <button class="stock-btn" data-mode="cream-press" aria-pressed="false" title="Warm paper, dark ink">Cream</button>
+              <button class="stock-btn" data-mode="blueprint" aria-pressed="false" title="Cyanotype blueprint linen">Blueprint</button>
+              <button class="stock-btn is-active" data-mode="darkroom" aria-pressed="true" title="Halftone darkroom (default)">Darkroom</button>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main class="magazine-issue-folio">
+    <div id="editorial-spreads-container" class="editorial-spreads-container"></div>
+    <noscript><p class="noscript">THE BOOP REVIEW is an interactive edition and needs JavaScript to lay out its folios.</p></noscript>
+  </main>
+
+  <nav id="page-reader-controls" class="page-reader-controls" aria-label="Full-screen page navigation" hidden>
+    <button id="page-reader-prev" type="button" class="page-turn-button" aria-label="Previous folio"><span aria-hidden="true">←</span><span class="page-turn-word">Previous</span></button>
+    <div class="page-reader-position">
+      <label class="sr-only" for="page-reader-jump">Go to folio</label>
+      <div class="page-reader-selector">
+        <select id="page-reader-jump"></select>
+        <div class="page-reader-zoom" role="group" aria-label="Sheet zoom">
+          <button id="page-reader-fit" type="button" aria-pressed="true" title="Zoom out to fit the whole sheet">Fit sheet</button>
+          <button id="page-reader-fill" type="button" aria-pressed="false" title="Zoom in to fill the reading area">Fill view <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <p class="page-reader-hint" id="page-reader-hint">Whole sheet · scroll or ← → to turn</p>
+    </div>
+    <button id="page-reader-next" type="button" class="page-turn-button" aria-label="Next folio"><span class="page-turn-word">Next</span><span aria-hidden="true">→</span></button>
+    <div class="page-reading-track" aria-hidden="true"><span id="page-reading-progress"></span></div>
+  </nav>
+  <div id="page-reader-announcement" class="sr-only" role="status" aria-live="polite"></div>
+
+  <dialog id="finder" class="reader-dialog" aria-labelledby="finder-title">
+    <div class="reader-dialog-heading"><h2 id="finder-title">Find in this issue</h2><button type="button" data-close-dialog aria-label="Close finder">✕</button></div>
+    <label class="sr-only" for="finder-query">Search folios, topics or terms</label>
+    <input id="finder-query" type="search" placeholder="Try “tail”, “spend cap”, “salmon”…" autocomplete="off" aria-controls="finder-results" />
+    <p id="finder-count" class="finder-count" role="status"></p>
+    <ul id="finder-results" class="finder-results"></ul>
+    <p id="finder-empty" hidden>No folio matches. Try another term.</p>
+    <div class="finder-footer"><a href="#toc-spread">Contents ↗</a><span>Esc to close</span></div>
+  </dialog>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "the-boop-review",
+  "version": "1.0.0",
+  "description": "THE BOOP REVIEW — a living editorial monograph on BOOP, the agent platform that lets pets operate their own agents.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "check:syntax": "node scripts/check-syntax.mjs",
+    "test": "node --test test/*.test.mjs",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "engines": { "node": ">=22.0.0" },
+  "devDependencies": { "puppeteer-core": "^24.0.0" },
+  "license": "MIT"
+}
